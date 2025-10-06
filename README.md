@@ -11,17 +11,6 @@ Apasionado por la innovación tecnológica, el aprendizaje continuo y la constru
 - Bases de datos: MySQL | PostgreSQL | MongoDB  
 - Herramientas: GitHub | Docker | Postman | Scrum  
 
----
-
-### 🎯 Expectativas con el curso de Ethereum  
-Me interesa el ecosistema **Web3** y quiero profundizar en:  
-- Cómo se gestiona la **seguridad** en blockchain.  
-- De qué manera se **validan las transacciones** y los contratos inteligentes.  
-- Cuáles son los componentes principales del **ecosistema Ethereum** y cómo interactúan.  
-
-Mi objetivo es aplicar estos conocimientos en proyectos reales y explorar oportunidades dentro del mundo de la descentralización.  
-
----
 
 ### 📫 Contacto  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ariel-rz)  
